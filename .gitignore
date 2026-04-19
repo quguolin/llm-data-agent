@@ -1,0 +1,35 @@
+# ---------- 密钥与本地配置 ----------
+.env
+.env.local
+*.key
+
+# ---------- Python ----------
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.Python
+build/
+dist/
+
+# ---------- 虚拟环境 ----------
+.venv/
+venv/
+env/
+
+# ---------- 运行期产物 ----------
+log/
+sessions/
+experience/
+
+# ---------- 用户数据（不进仓库）----------
+data/*
+!data/.gitkeep
+!data/README.md
+
+# ---------- 备份与 IDE ----------
+*.bak
+.DS_Store
+.idea/
+.vscode/
+*.swp
